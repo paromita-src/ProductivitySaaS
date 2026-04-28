@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  server:
+    build:
+      context: ./server
+    container_name: productivity_server
+    ports:
+      - "5000:5000"
+    environment:
+      - PORT=5000
+      - MONGO_URI=${MONGO_URI}
+      - JWT_SECRET=supersecretjwtkey_12345
+    restart: unless-stopped
+
+  client:
+    build:
+      context: ./client
+      args:
+        # Use localhost for client connecting to server locally from browser
+        - VITE_API_URL=http://167.71.224.56:5000
+    container_name: productivity_client
+    ports:
+      - "80:80"
+    depends_on:
+      - server
+    restart: unless-stopped
