@@ -11,7 +11,7 @@ const initialState = {
   message: '',
 };
 
-const API_URL = import.meta.env.VITE_API_URL ? `${import.meta.env.VITE_API_URL}/api/auth/` : 'http://localhost:5000/api/auth/';
+const API_URL = import.meta.env.VITE_API_URL ? `${import.meta.env.VITE_API_URL}/api/auth/` : 'http://localhost:8000/api/auth/';
 
 // Register user
 export const register = createAsyncThunk('auth/register', async (userData, thunkAPI) => {

@@ -24,7 +24,7 @@ A production-ready Full Stack Web Application (MERN + Redux + Socket.io) for man
    ```
 4. The application will be available at:
    - Frontend: http://localhost
-   - Backend API: http://localhost:5000
+   - Backend API: http://localhost:8000
 
 To stop the containers:
 ```bash

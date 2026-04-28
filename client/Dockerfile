@@ -23,6 +23,6 @@ COPY --from=build /usr/src/app/dist /usr/share/nginx/html
 # Add custom nginx config for React router
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 
-EXPOSE 80
+EXPOSE 8080
 
 CMD ["nginx", "-g", "daemon off;"]
